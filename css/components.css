@@ -722,3 +722,97 @@ mark.sorot {
   outline: none;
   border-color: var(--accent);
 }
+
+/* ---------- Latihan: jawaban, umpan balik, hint ---------- */
+.latihan-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+}
+
+.latihan-input {
+  min-height: var(--tap);
+  padding: 0 var(--s2);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  font-size: var(--fs-body);
+}
+
+.latihan-input:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.latihan-input:disabled {
+  background: var(--surface);
+}
+
+.latihan-aksi,
+.cek-ulang-aksi {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s1);
+}
+
+.umpan:empty,
+.hint-list:empty {
+  display: none;
+}
+
+.umpan > * + * {
+  margin-top: 4px;
+}
+
+.umpan-benar {
+  color: var(--ok);
+  font-weight: 700;
+}
+
+.umpan-salah {
+  color: var(--err);
+  font-weight: 600;
+}
+
+.umpan-info {
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+
+.hint-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+}
+
+.hint-item {
+  padding: var(--s1) var(--s2);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.hint-label {
+  font-weight: 700;
+}
+
+.pembahasan,
+.cek-ulang {
+  padding: var(--s2);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.pembahasan > * + *,
+.cek-ulang > * + * {
+  margin-top: var(--s1);
+}
+
+.pembahasan:focus {
+  outline: none;
+}
+
+.pembahasan-judul,
+.cek-ulang-judul {
+  font-weight: 700;
+}

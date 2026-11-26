@@ -59,6 +59,98 @@
       ]
     },
     {
+      "tipe": "latihan",
+      "id": "m0-l1",
+      "judul": "Membandingkan pecahan",
+      "soal": "Mana yang lebih besar, {2/5} atau {3/8}?",
+      "visual": [
+        {
+          "jenis": "batang",
+          "atas": 2,
+          "bawah": 5,
+          "keterangan": "{2/5}"
+        },
+        {
+          "jenis": "batang",
+          "atas": 3,
+          "bawah": 8,
+          "keterangan": "{3/8}"
+        }
+      ],
+      "tahap": [
+        {
+          "pertanyaan": "Samakan dulu penyebutnya. Berapa penyebut bersama terkecil dari 5 dan 8?",
+          "jawaban": "40",
+          "hint": [
+            "Cari bilangan yang habis dibagi 5 dan juga habis dibagi 8.",
+            "Tulis kelipatan 8: 8, 16, 24, 32, … Mana yang juga habis dibagi 5?",
+            "Contoh lain: untuk penyebut 4 dan 6, kelipatan 6 adalah 6, 12, … Angka 12 habis dibagi 4, jadi penyebut bersamanya 12."
+          ],
+          "salahUmum": {
+            "13": "Penyebut bersama dicari dari kelipatan, bukan dengan menjumlahkan 5 + 8."
+          },
+          "penjelasan": "5 × 8 = 40, dan 40 habis dibagi 5 maupun 8.",
+          "pembahasan": "Kelipatan 8: 8, 16, 24, 32, 40. Bilangan pertama yang juga habis dibagi 5 adalah 40. Jadi penyebut bersamanya 40."
+        },
+        {
+          "pertanyaan": "{2/5} = …/40. Berapa pembilangnya?",
+          "jawaban": "16",
+          "terimaJuga": [
+            "16/40"
+          ],
+          "hint": [
+            "Penyebut 5 diubah menjadi 40. Dikali berapa?",
+            "Kalikan pembilang dengan bilangan yang sama seperti penyebutnya.",
+            "Contoh lain: {3/4} = …/12. Karena 4 × 3 = 12, maka 3 × 3 = 9, jadi {9/12}."
+          ],
+          "salahUmum": {
+            "2": "Penyebutnya dikali 8. Pembilangnya juga harus dikali 8."
+          },
+          "penjelasan": "5 × 8 = 40, maka 2 × 8 = 16. Jadi {2/5} = {16/40}.",
+          "pembahasan": "Penyebut 5 dikali 8 menjadi 40. Pembilang 2 juga dikali 8 menjadi 16. Jadi {2/5} = {16/40}."
+        },
+        {
+          "pertanyaan": "{3/8} = …/40. Berapa pembilangnya?",
+          "jawaban": "15",
+          "terimaJuga": [
+            "15/40"
+          ],
+          "hint": [
+            "Penyebut 8 diubah menjadi 40. Dikali berapa?",
+            "Kalikan pembilang 3 dengan bilangan yang sama.",
+            "Contoh lain: {5/6} = …/12. Karena 6 × 2 = 12, maka 5 × 2 = 10, jadi {10/12}."
+          ],
+          "salahUmum": {
+            "3": "Penyebutnya dikali 5. Pembilangnya juga harus dikali 5."
+          },
+          "penjelasan": "8 × 5 = 40, maka 3 × 5 = 15. Jadi {3/8} = {15/40}.",
+          "pembahasan": "Penyebut 8 dikali 5 menjadi 40. Pembilang 3 juga dikali 5 menjadi 15. Jadi {3/8} = {15/40}."
+        },
+        {
+          "pertanyaan": "Jadi, mana yang lebih besar? Tulis pecahannya.",
+          "jawaban": "2/5",
+          "terimaJuga": [
+            "16/40"
+          ],
+          "hint": [
+            "Penyebut keduanya sekarang sudah sama.",
+            "Jika penyebutnya sama, pecahan dengan pembilang lebih besar adalah pecahan yang lebih besar.",
+            "Contoh lain: {9/12} dan {10/12}. Karena 10 lebih dari 9, maka {10/12} lebih besar."
+          ],
+          "salahUmum": {
+            "3/8": "Bandingkan pembilangnya setelah penyebutnya sama: 16 atau 15, mana yang lebih besar?"
+          },
+          "penjelasan": "16 lebih dari 15, jadi {16/40} lebih besar dari {15/40}. Artinya {2/5} lebih besar dari {3/8}.",
+          "pembahasan": "{2/5} = {16/40} dan {3/8} = {15/40}. Penyebutnya sama, dan 16 lebih dari 15. Jadi {2/5} lebih besar."
+        }
+      ],
+      "cekUlang": {
+        "pertanyaan": "Dalam desimal, {2/5} = 0,4 dan {3/8} = 0,375. Apakah ini cocok dengan jawabanmu?",
+        "benar": "Ya",
+        "penjelasan": "0,4 lebih besar dari 0,375. Mengubah ke desimal adalah cara lain untuk mengecek."
+      }
+    },
+    {
       "tipe": "ringkasan",
       "poin": [
         "Pembilang = bagian yang diambil. Penyebut = seluruh bagian.",

@@ -71,6 +71,11 @@ h1:focus {
   min-height: 100dvh;
 }
 
+/* Atribut hidden harus selalu menang atas display dari kelas (mis. .btn-block { display: flex }). */
+[hidden] {
+  display: none !important;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;

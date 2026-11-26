@@ -129,7 +129,12 @@ export async function render(container, { nomor, k }) {
 
   const langkah = modul.langkah[k - 1];
   // Langkah tanpa "tipe" dianggap penjelasan biasa.
-  const penyaji = (PENYAJI[langkah.tipe ?? 'penjelasan'] ?? belumDidukung)(langkah, { mundur });
+  // perbaruiNav: penyaji (mis. latihan) memanggilnya saat status "boleh lanjut" berubah.
+  let aturLabel = () => {};
+  const penyaji = (PENYAJI[langkah.tipe ?? 'penjelasan'] ?? belumDidukung)(langkah, {
+    mundur,
+    perbaruiNav: () => aturLabel(),
+  });
   const persen = Math.round((k / total) * 100);
 
   container.innerHTML = `
@@ -157,15 +162,18 @@ export async function render(container, { nomor, k }) {
   `;
 
   const tombolLanjut = container.querySelector('[data-lanjut]');
-  const aturLabel = () => {
+  aturLabel = () => {
     const habis = !penyaji.sisa || penyaji.sisa() === 0;
     tombolLanjut.textContent = k === total && habis ? 'Selesai' : 'Lanjut';
+    // Latihan: Lanjut baru aktif setelah tahap ini selesai.
+    tombolLanjut.disabled = penyaji.bolehLanjut ? !penyaji.bolehLanjut() : false;
   };
 
   penyaji.pasang?.(container.querySelector('.step-body'));
   aturLabel();
 
   tombolLanjut.addEventListener('click', () => {
+    if (tombolLanjut.disabled) return;
     if (penyaji.lanjut?.()) return aturLabel();
     if (k < total) {
       location.hash = `#/modul/${nomor}/langkah/${k + 1}`;

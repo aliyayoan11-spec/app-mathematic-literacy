@@ -111,8 +111,9 @@ function bola(v) {
 function batang(v) {
   const bawah = Math.max(1, Math.min(Number(v.bawah) || 1, 24));
   const atas = Math.max(0, Math.min(Number(v.atas) || 0, bawah));
-  const lebarBagian = Math.min(48, Math.floor(288 / bawah));
-  const lebar = lebarBagian * bawah + 4;
+  // Lebar keseluruhan selalu sama (240 px), supaya pecahan berbeda penyebut bisa dibandingkan.
+  const lebarBagian = 240 / bawah;
+  const lebar = 244;
   const kotak = Array.from({ length: bawah }, (_, i) =>
     `<rect x="${2 + i * lebarBagian}" y="2" width="${lebarBagian}" height="36" class="${i < atas ? 'vis-arsir' : 'vis-kosong'}"/>`,
   ).join('');

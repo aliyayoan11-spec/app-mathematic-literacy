@@ -76,7 +76,10 @@
       "id": "m2-l1",
       "judul": "Paling sedikit satu Angka",
       "soal": "Dua koin dilempar bersamaan. Berapa peluang muncul paling sedikit satu Angka?",
-      "visual": { "jenis": "koin", "jumlah": 2 },
+      "visual": {
+        "jenis": "koin",
+        "jumlah": 2
+      },
       "tahap": [
         {
           "pertanyaan": "Berapa banyak anggota ruang sampel? n(S) =",
@@ -87,9 +90,11 @@
             "Contoh: untuk 1 koin dan 1 dadu, hasilnya 2 × 6 = 12."
           ],
           "salahUmum": {
-            "3": "Apakah AG dan GA sama? Ingat, koin pertama dan koin kedua berbeda.",
-            "2": "Itu ruang sampel satu koin. Di sini ada dua koin."
-          }
+            "2": "Itu ruang sampel satu koin. Di sini ada dua koin.",
+            "3": "Apakah AG dan GA sama? Ingat, koin pertama dan koin kedua berbeda."
+          },
+          "penjelasan": "Koin 1 punya 2 hasil, koin 2 punya 2 hasil: 2 × 2 = 4. S = {AA, AG, GA, GG}.",
+          "pembahasan": "Koin 1 bisa A atau G, koin 2 bisa A atau G. Hasilnya AA, AG, GA, GG. Jadi n(S) = 4."
         },
         {
           "pertanyaan": "Berapa banyak hasil yang memuat paling sedikit satu A?",
@@ -97,21 +102,76 @@
           "hint": [
             "Cek satu per satu: AA, AG, GA, GG.",
             "Mana yang ada huruf A-nya?",
-            "Contoh lain: pada satu dadu, hasil yang genap adalah 2, 4, dan 6. Jadi ada 3 hasil."
-          ]
+            "Contoh lain: pada satu dadu, mata yang lebih dari 5 hanya 6. Jadi ada 1 hasil."
+          ],
+          "penjelasan": "AA, AG, dan GA memuat A. Jadi ada 3 hasil.",
+          "pembahasan": "Dari AA, AG, GA, GG, hanya GG yang tidak memuat A. Jadi ada 3 hasil."
         },
         {
           "pertanyaan": "Peluangnya P =",
           "jawaban": "3/4",
-          "terimaJuga": ["0,75", "0.75", "6/8"],
+          "terimaJuga": [
+            "0,75",
+            "0.75",
+            "6/8"
+          ],
           "hint": [
             "Peluang = n(A) : n(S).",
             "Ambil n(A) dari tahap 2 dan n(S) dari tahap 1.",
             "Contoh lain: jika n(A) = 2 dan n(S) = 5, peluangnya 2/5."
-          ]
+          ],
+          "penjelasan": "P = {n(A)/n(S)} = {3/4}.",
+          "pembahasan": "n(A) = 3 dan n(S) = 4, jadi P = {3/4}."
         }
       ],
-      "cekUlang": "Apakah peluangmu berada di antara 0 dan 1?"
+      "cekUlang": {
+        "pertanyaan": "Apakah peluangmu berada di antara 0 dan 1?",
+        "benar": "Ya",
+        "penjelasan": "{3/4} = 0,75, ada di antara 0 dan 1. Peluang selalu bernilai 0 sampai 1."
+      }
+    },
+    {
+      "tipe": "latihan",
+      "id": "m2-l2",
+      "judul": "Titik sampel dua dadu",
+      "soal": "Dua dadu dilempar bersamaan. Berapa banyak titik sampelnya?",
+      "visual": {
+        "jenis": "dadu",
+        "jumlah": 2
+      },
+      "tahap": [
+        {
+          "pertanyaan": "Dadu pertama punya berapa mata?",
+          "jawaban": "6",
+          "hint": [
+            "Lihat sisi-sisi dadu.",
+            "Sebutkan mata dadu satu per satu, mulai dari 1.",
+            "Contoh lain: koin punya 2 sisi, yaitu A dan G."
+          ],
+          "penjelasan": "Mata dadu: 1, 2, 3, 4, 5, 6. Ada 6 mata.",
+          "pembahasan": "Sebuah dadu punya mata 1, 2, 3, 4, 5, dan 6. Jadi ada 6 mata."
+        },
+        {
+          "pertanyaan": "Berapa banyak titik sampel dua dadu? n(S) =",
+          "jawaban": "36",
+          "hint": [
+            "Setiap mata dadu 1 bisa berpasangan dengan setiap mata dadu 2.",
+            "Bayangkan tabel: baris = dadu 1, kolom = dadu 2. Ada berapa kotak?",
+            "Contoh lain: 1 koin dan 1 dadu menghasilkan 2 × 6 = 12 titik sampel."
+          ],
+          "salahUmum": {
+            "12": "Setiap mata dadu 1 berpasangan dengan 6 mata dadu 2. Dijumlah atau dikali?",
+            "24": "Coba bayangkan tabel dadu 1 × dadu 2. Ada berapa kotak?"
+          },
+          "penjelasan": "6 baris × 6 kolom = 36 pasangan, dari (1, 1) sampai (6, 6).",
+          "pembahasan": "Mata 1 pada dadu 1 berpasangan dengan 6 mata dadu 2. Begitu juga mata 2 sampai 6. Jadi n(S) = 6 × 6 = 36."
+        }
+      ],
+      "cekUlang": {
+        "pertanyaan": "Apakah (1, 2) dan (2, 1) adalah dua titik sampel yang berbeda?",
+        "benar": "Ya",
+        "penjelasan": "(1, 2) berarti dadu 1 = 1 dan dadu 2 = 2, sedangkan (2, 1) sebaliknya. Keduanya berbeda, seperti AG dan GA."
+      }
     },
     {
       "tipe": "ringkasan",

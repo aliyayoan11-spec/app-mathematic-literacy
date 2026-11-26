@@ -5,6 +5,70 @@
     {
       "judul": "Apa itu Peluang Empirik?",
       "teks": "**Peluang empirik** (peluang eksperimen) adalah peluang suatu kejadian berdasarkan hasil kenyataan percobaan (data riil) yang telah dilakukan, bukan berdasarkan teori.\n\nRumus Peluang Empirik:\nP(A) = {Banyaknya muncul kejadian A/Total seluruh percobaan}"
+    },
+    {
+      "tipe": "latihan",
+      "id": "m4-l1",
+      "judul": "Frekuensi relatif",
+      "soal": "Rani melempar sebuah koin 40 kali. Sisi Angka muncul 18 kali dan sisi Gambar muncul 22 kali. Berapa frekuensi relatif muncul Angka?",
+      "visual": {
+        "jenis": "koin",
+        "jumlah": 1
+      },
+      "tahap": [
+        {
+          "pertanyaan": "Berapa banyak percobaan seluruhnya?",
+          "jawaban": "40",
+          "hint": [
+            "Baca lagi: Rani melempar koin berapa kali?",
+            "Banyak percobaan = banyak Angka muncul + banyak Gambar muncul.",
+            "Contoh lain: dadu dilempar 30 kali, jadi banyak percobaannya 30."
+          ],
+          "salahUmum": {
+            "18": "Itu banyak Angka muncul. Yang ditanya banyak lemparan seluruhnya.",
+            "22": "Itu banyak Gambar muncul. Yang ditanya banyak lemparan seluruhnya."
+          },
+          "penjelasan": "18 + 22 = 40, sama dengan banyak lemparan Rani.",
+          "pembahasan": "Rani melempar koin 40 kali. Cek: 18 Angka + 22 Gambar = 40. Jadi banyak percobaan 40."
+        },
+        {
+          "pertanyaan": "Berapa kali sisi Angka muncul?",
+          "jawaban": "18",
+          "hint": [
+            "Cari data sisi Angka di soal.",
+            "Baca kalimat \"Sisi Angka muncul … kali\".",
+            "Contoh lain: jika Gambar muncul 12 kali, banyak muncul Gambar adalah 12."
+          ],
+          "salahUmum": {
+            "22": "Itu banyak Gambar. Yang ditanya sisi Angka."
+          },
+          "penjelasan": "Angka muncul 18 kali.",
+          "pembahasan": "Di soal tertulis sisi Angka muncul 18 kali."
+        },
+        {
+          "pertanyaan": "Frekuensi relatif muncul Angka =",
+          "jawaban": "18/40",
+          "terimaJuga": [
+            "9/20"
+          ],
+          "hint": [
+            "Frekuensi relatif = banyak muncul dibagi banyak percobaan.",
+            "Ambil banyak muncul dari tahap 2 dan banyak percobaan dari tahap 1.",
+            "Contoh lain: dadu dilempar 30 kali dan mata 6 muncul 4 kali, maka frekuensi relatifnya {4/30}."
+          ],
+          "salahUmum": {
+            "18/22": "Pembaginya adalah banyak percobaan seluruhnya, bukan banyak Gambar.",
+            "22/40": "Itu untuk sisi Gambar. Cek lagi kejadian yang ditanyakan."
+          },
+          "penjelasan": "{18/40} → dibagi 2 → {9/20} = 0,45.",
+          "pembahasan": "Angka muncul 18 kali dari 40 percobaan. Frekuensi relatif = {18/40} = {9/20} = 0,45."
+        }
+      ],
+      "cekUlang": {
+        "pertanyaan": "Peluang teoretis muncul Angka adalah {1/2} = 0,5. Apakah frekuensi relatif 0,45 cukup dekat dengan 0,5?",
+        "benar": "Ya",
+        "penjelasan": "Hasil percobaan biasanya dekat dengan peluang teoretis, tetapi tidak harus sama persis. Makin banyak percobaan, biasanya makin dekat."
+      }
     }
   ]
 }

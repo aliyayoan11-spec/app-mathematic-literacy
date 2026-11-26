@@ -169,10 +169,20 @@ Daftar modul (judul, nomor, nama file, perkiraan menit) ada di `data/daftar-modu
 
 Kolom tambahan: `"label": false` (sembunyikan "Koin 1/Koin 2"), `"keterangan"` (teks kecil di bawah visual), `"alt"` (teks untuk pembaca layar; jika kosong dibuat otomatis).
 
-### 3.2 Pemeriksaan jawaban latihan
-- Normalisasi: hapus spasi, ubah koma desimal ke titik.
-- Pecahan dianggap benar jika **nilainya sama** dengan kunci (6/8 = 3/4), kecuali tahap meminta "bentuk paling sederhana".
+### 3.2 Pemeriksaan jawaban latihan (`js/penilai.js`)
+- Normalisasi: hapus spasi, huruf kecil, ubah koma desimal ke titik, buang awalan seperti `P =`, `n(S) =`, `Fh =`.
+- Pecahan/desimal/persen dianggap benar jika **nilainya sama** dengan kunci (6/8 = 3/4 = 0,75 = 75%), kecuali tahap memakai `"bentukSederhana": true`. Desimal yang dibulatkan (min. 2 angka di belakang koma, selisih < 0,005) juga diterima, mis. 0,33 untuk 1/3.
 - Jika cocok dengan `salahUmum`, tampilkan pesan khususnya.
+
+### 3.3 Kolom langkah `latihan`
+| Kolom | Isi |
+|---|---|
+| `id` | unik, mis. `m3-l2` (kunci pencatatan di `state.latihan`) |
+| `judul`, `soal`, `visual` | soal ditampilkan di kotak soal sticky |
+| `tahap[]` | `pertanyaan`, `jawaban`, `terimaJuga?`, `bentukSederhana?`, `hint` (tepat 3, **tanpa jawaban**), `salahUmum?` (jawaban salah → pesan), `penjelasan` (asal angka, tampil saat benar), `pembahasan` (tampil setelah 3× salah + 3 hint) |
+| `cekUlang` | `{ "pertanyaan", "benar": "Ya" \| "Tidak", "penjelasan" }` — muncul setelah tahap terakhir |
+
+Alur: Cek → benar (✓ + penjelasan, Lanjut aktif) / salah (pesan `salahUmum` atau "Belum tepat", saran Hint). Hint dibuka satu level per tekan. "Lihat pembahasan" muncul setelah 3× salah **dan** 3 hint dibuka. Lanjut di tahap terakhir aktif setelah cek ulang dijawab. Latihan harus **berbeda** dari 4 soal tes.
 
 ## 4. State di localStorage
 
@@ -185,7 +195,7 @@ Kunci: `peluangku_v1`
     "modul-1": { "selesai": false, "langkahTerakhir": 2 }
   },
   "latihan": {
-    "m2-l1": { "percobaan": 2, "hintDipakai": 1, "benar": true }
+    "m2-l1": { "percobaan": 2, "hintDipakai": 1, "benar": true, "pembahasanDibuka": false, "selesai": true }
   },
   "tes": {
     "pre":  { "jawaban": ["...", "...", "...", "..."], "mulai": "...", "selesai": "...", "terkirim": true },

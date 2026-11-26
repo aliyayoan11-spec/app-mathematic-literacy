@@ -9,6 +9,61 @@
     {
       "judul": "Contoh Ruang Sampel Dadu",
       "teks": "Jika kita melempar sebuah dadu bermata enam, maka kemungkinan hasil yang muncul adalah angka 1, 2, 3, 4, 5, atau 6.\n\n- **Ruang Sampel (S)** = {1, 2, 3, 4, 5, 6}\n- **Banyaknya titik sampel n(S)** = 6"
+    },
+    {
+      "tipe": "latihan",
+      "id": "m1-l1",
+      "judul": "Kelereng dalam kantong",
+      "soal": "Sebuah kantong berisi 4 kelereng hijau dan 5 kelereng kuning. Satu kelereng diambil secara acak.",
+      "visual": {
+        "jenis": "bola",
+        "isi": [
+          {
+            "warna": "hijau",
+            "jumlah": 4
+          },
+          {
+            "warna": "kuning",
+            "jumlah": 5
+          }
+        ]
+      },
+      "tahap": [
+        {
+          "pertanyaan": "Berapa banyak titik sampel, yaitu semua kelereng yang mungkin terambil? n(S) =",
+          "jawaban": "9",
+          "hint": [
+            "Setiap kelereng adalah satu kemungkinan hasil.",
+            "Jumlahkan banyak kelereng hijau dan kelereng kuning.",
+            "Contoh lain: kotak berisi 2 bola merah dan 6 bola biru, maka n(S) = 2 + 6 = 8."
+          ],
+          "salahUmum": {
+            "2": "Itu banyak warna. Setiap kelereng adalah satu hasil, jadi hitung semua kelerengnya."
+          },
+          "penjelasan": "Ada 4 hijau + 5 kuning = 9 kelereng. Jadi n(S) = 9.",
+          "pembahasan": "Setiap kelereng bisa terambil, jadi n(S) adalah banyak semua kelereng: 4 + 5 = 9."
+        },
+        {
+          "pertanyaan": "Kejadian A: terambil kelereng kuning. Berapa n(A)?",
+          "jawaban": "5",
+          "hint": [
+            "Kejadian A hanya memuat hasil yang diminta soal.",
+            "Hitung kelereng yang berwarna kuning saja.",
+            "Contoh lain: dari 2 bola merah dan 6 bola biru, kejadian terambil bola merah punya n = 2."
+          ],
+          "salahUmum": {
+            "1": "Kuning memang satu warna, tetapi kelereng kuningnya ada beberapa. Hitung kelerengnya.",
+            "9": "Itu semua kelereng. Kejadian A hanya kelereng kuning."
+          },
+          "penjelasan": "Ada 5 kelereng kuning. Jadi n(A) = 5.",
+          "pembahasan": "Kejadian A adalah terambil kelereng kuning. Banyak kelereng kuning 5, jadi n(A) = 5."
+        }
+      ],
+      "cekUlang": {
+        "pertanyaan": "Apakah n(A) lebih kecil dari n(S)?",
+        "benar": "Ya",
+        "penjelasan": "Kejadian adalah bagian dari ruang sampel, jadi n(A) tidak pernah lebih dari n(S)."
+      }
     }
   ]
 }

@@ -5,6 +5,78 @@
     {
       "judul": "Menghitung Frekuensi Harapan",
       "teks": "**Frekuensi harapan** (Fh) adalah banyaknya kemunculan suatu kejadian yang diharapkan dari sejumlah total percobaan yang dilakukan.\n\nRumus:\nFh = P(A) × Jumlah Percobaan"
+    },
+    {
+      "tipe": "latihan",
+      "id": "m5-l1",
+      "judul": "Frekuensi harapan",
+      "soal": "Sebuah dadu dilempar 120 kali. Berapa frekuensi harapan muncul mata dadu kelipatan 3?",
+      "visual": {
+        "jenis": "dadu",
+        "mata": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "label": false
+      },
+      "tahap": [
+        {
+          "pertanyaan": "Mata dadu yang merupakan kelipatan 3 ada berapa? n(A) =",
+          "jawaban": "2",
+          "hint": [
+            "Tulis semua mata dadu, lalu tandai yang habis dibagi 3.",
+            "Kelipatan 3 adalah bilangan yang habis dibagi 3.",
+            "Contoh lain: mata dadu kelipatan 4 hanya ada satu, yaitu 4."
+          ],
+          "salahUmum": {
+            "1": "Ingat, 3 × 2 = 6. Apakah 6 juga kelipatan 3?",
+            "3": "Kelipatan 3 adalah 3, 6, 9, … Mana yang ada di dadu?"
+          },
+          "penjelasan": "Kelipatan 3 pada dadu: 3 dan 6. Jadi n(A) = 2.",
+          "pembahasan": "Mata dadu 1 sampai 6. Yang habis dibagi 3 hanya 3 dan 6. Jadi n(A) = 2."
+        },
+        {
+          "pertanyaan": "Peluangnya P(A) =",
+          "jawaban": "2/6",
+          "terimaJuga": [
+            "1/3"
+          ],
+          "hint": [
+            "P(A) = n(A) dibagi n(S).",
+            "Satu dadu punya 6 mata, jadi n(S) adalah banyak mata dadu.",
+            "Contoh lain: mata dadu genap ada 3, jadi peluangnya {3/6}."
+          ],
+          "salahUmum": {
+            "2/3": "Penyebutnya adalah banyak semua mata dadu."
+          },
+          "penjelasan": "P(A) = {2/6} → dibagi 2 → {1/3}.",
+          "pembahasan": "n(A) = 2 dan n(S) = 6, jadi P(A) = {2/6} = {1/3}."
+        },
+        {
+          "pertanyaan": "Frekuensi harapan Fh =",
+          "jawaban": "40",
+          "hint": [
+            "Fh = P(A) × banyak percobaan.",
+            "Kalikan peluang dari tahap 2 dengan 120.",
+            "Contoh lain: koin dilempar 50 kali, P(Angka) = {1/2}, maka Fh = {1/2} × 50 = 25."
+          ],
+          "salahUmum": {
+            "60": "Cek lagi peluangnya. Apakah P(A) sama dengan {1/2}?",
+            "240": "Fh = P(A) × banyak percobaan. Pakai peluangnya, bukan n(A)."
+          },
+          "penjelasan": "Fh = {1/3} × 120 = 120 : 3 = 40.",
+          "pembahasan": "P(A) = {1/3} dan banyak percobaan 120. Fh = {1/3} × 120 = 40."
+        }
+      ],
+      "cekUlang": {
+        "pertanyaan": "Apakah frekuensi harapanmu lebih kecil dari banyak percobaan, yaitu 120?",
+        "benar": "Ya",
+        "penjelasan": "Peluang tidak pernah lebih dari 1, jadi frekuensi harapan tidak mungkin lebih dari banyak percobaan."
+      }
     }
   ]
 }

@@ -24,12 +24,14 @@ Centang `[x]` setiap tugas yang selesai. Kerjakan berurutan. Satu tahap selesai 
 - [x] Sorotan untuk angka yang baru muncul
 
 ## Tahap 3 — Latihan interaktif
-- [ ] Layar Latihan: kotak soal sticky + kolom jawaban per tahap — versi dasar sudah ada (`js/screens/practice.js`: kotak soal sticky, pertanyaan tahap satu per satu, panel Tanya Pembimbing); **kolom jawaban + tombol Cek belum**
-- [ ] Pemeriksa jawaban (normalisasi, kesetaraan pecahan, `terimaJuga`)
-- [ ] Umpan balik `salahUmum`
-- [ ] Panel hint 3 level + pencatatan hint dipakai
-- [ ] Pertanyaan cek ulang
-- [ ] Tombol "Lihat pembahasan" setelah 3× salah
+- [x] Layar Latihan: kotak soal sticky + kolom jawaban per tahap (`js/screens/practice.js`); Lanjut aktif setelah tahap selesai
+- [x] Pemeriksa jawaban (normalisasi, kesetaraan pecahan, `terimaJuga`, desimal dibulatkan) — `js/penilai.js`
+- [x] Umpan balik `salahUmum`
+- [x] Panel hint 3 level + pencatatan hint dipakai (`js/components/hint-panel.js`)
+- [x] Pertanyaan cek ulang (Ya/Tidak + penjelasan)
+- [x] Tombol "Lihat pembahasan" setelah 3× salah **dan** semua hint dibuka (dicatat `pembahasanDibuka`)
+- [x] Minimal 1 latihan per modul 0–5 (8 latihan, 23 tahap); kunci dihitung ulang otomatis; tidak ada hint yang memuat jawaban
+- [x] Panel Tanya Pembimbing di semua latihan
 
 ## Tahap C — Chatbot pembimbing (RMT, DeepSeek via Vercel)
 Backend boleh dikerjakan lebih dulu; tampilan chat setelah layar latihan (Tahap 3) jadi.
