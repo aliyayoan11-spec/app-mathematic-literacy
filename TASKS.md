@@ -57,13 +57,14 @@ Backend boleh dikerjakan lebih dulu; tampilan chat setelah layar latihan (Tahap 
 ## Tahap 5 — Konten
 - [ ] Tulis `modul-0` s.d. `modul-5` (JSON) sesuai `KONTEN.md`
 - [ ] Hitung ulang semua kunci jawaban
-- [ ] Tulis `tes.json` (4 soal Tabel 2, persis sama)
+- [x] Tulis `tes.json` (4 soal Tabel 2, persis sama; tanpa kunci jawaban)
 
 ## Tahap 6 — Tes & pengiriman data
-- [ ] Layar Tes (mode pre & post), tanpa hint/umpan balik
-- [ ] Aturan akses: pretest dulu; posttest setelah semua modul selesai
-- [ ] Buat Google Sheet (tab `Pretest`, `Posttest`) + Apps Script `doPost`, deploy Web App
-- [ ] `api.js`: kirim, tangani gagal, kirim ulang, salin jawaban
+- [x] Layar Tes (mode pre & post), tanpa hint/umpan balik/chatbot; jawaban tersimpan otomatis; konfirmasi "Kirim jawaban?"; tes terkunci setelah dikirim
+- [ ] Aturan akses: pretest dulu; posttest setelah semua modul selesai — kode ada di riwayat git, tetapi `js/akses.js` saat ini memakai **Mode Bebas Testing** (semua terbuka). Kembalikan sebelum dipakai siswa
+- [ ] Buat Google Sheet (tab `Pretest`, `Posttest`) + Apps Script `doPost`, deploy Web App, isi `APPS_SCRIPT_URL` di `js/config.js`
+- [x] `api.js`: kirim, tangani gagal, kirim ulang, salin jawaban (pengiriman sungguhan belum diuji karena URL Apps Script belum ada)
+- [x] Halaman peneliti tersembunyi `#/peneliti`: status perangkat, salin jawaban, reset progres (konfirmasi ketik RESET)
 - [ ] (Opsional) Skala usaha mental per modul
 
 ## Tahap 7 — Penyelesaian

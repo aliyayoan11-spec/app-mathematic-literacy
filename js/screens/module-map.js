@@ -23,7 +23,9 @@ function item({ href, status, judul, keterangan }) {
 
 function keteranganModul(status, modul) {
   if (status === 'selesai') return 'Selesai · ketuk untuk mengulang';
-  if (status === 'sedang') return `Kerjakan sekarang · ±${modul.perkiraanMenit} menit`;
+  if (status === 'sedang') {
+    return modul.perkiraanMenit ? `Kerjakan sekarang · ±${modul.perkiraanMenit} menit` : 'Kerjakan sekarang';
+  }
   return 'Terkunci';
 }
 

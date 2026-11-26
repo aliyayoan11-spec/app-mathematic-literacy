@@ -79,7 +79,7 @@ function renderSoal(container, jenis, n, tes) {
 
     <article class="soal-tes">
       <h1>${n}. ${teksBarisHTML(soal.judul)}</h1>
-      <div class="soal-teks">${teksHTML(soal.teks)}${tabelHTML(soal.tabel)}</div>
+      <div class="soal-teks">${teksHTML(soal.teks)}${tabelHTML(soal.tabel)}${teksHTML(soal.teksSetelahTabel)}</div>
     </article>
 
     <div class="field field-jawaban">

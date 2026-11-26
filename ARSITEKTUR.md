@@ -151,8 +151,11 @@ Daftar modul (judul, nomor, nama file, perkiraan menit) ada di `data/daftar-modu
 | `{3/10}` | pecahan bertingkat (pembilang di atas garis) |
 | `==36==` | sorotan kuning lembut: angka/hasil yang baru muncul (di `contoh`, hanya tahap terbaru yang disorot) |
 | `**berbeda**` | huruf tebal |
+| `*kutipan*` | huruf miring |
 
-`teks` boleh satu string atau array string (beberapa paragraf). Kurung kurawal tanpa garis miring, misalnya `S = {A, G}`, tampil apa adanya.
+`teks` boleh satu string atau array string. Di dalam string: baris kosong = paragraf baru, baris baru biasa = pindah baris, baris diawali `- ` = butir daftar. Kurung kurawal tanpa garis miring, misalnya `S = {A, G}`, tampil apa adanya. Rumus LaTeX (`$...$`) **tidak** didukung.
+
+`data/tes.json` (instrumen, tanpa kunci jawaban): `petunjuk` + 4 `soal`, masing-masing `no`, `judul`, `teks`, opsional `tabel` (`kepala`, `baris`) dan `teksSetelahTabel` (teks yang tampil di bawah tabel).
 
 **Visual** (`visual` pada langkah atau pada tahap; boleh satu objek atau array):
 
@@ -221,8 +224,12 @@ Deploy sebagai **Web app** (Execute as: Me, Who has access: Anyone). Kirim dari 
 | `#/tes/pre/1` … `#/tes/pre/4` | Pretest |
 | `#/modul` | Peta modul |
 | `#/modul/2/langkah/3` | Langkah ke-3 modul 2 |
+| `#/tes/pre/selesai`, `#/tes/post/selesai` | Setelah tes dikirim: status pengiriman, Kirim ulang, Salin jawaban |
 | `#/tes/post/1` … | Posttest |
-| `#/selesai` | Selesai |
+| `#/selesai` | Dialihkan ke `#/tes/post/selesai` (atau peta modul) |
+| `#/peneliti` | Halaman peneliti (tersembunyi, tidak ditautkan): status, salin jawaban, reset progres |
+
+Tes yang sudah dikirim tidak bisa dibuka atau diubah lagi.
 
 Aturan akses: modul terbuka berurutan; posttest terbuka setelah semua modul selesai; pretest wajib sebelum modul pertama.
 

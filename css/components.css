@@ -591,3 +591,17 @@ mark.sorot {
 .daftar-info dd {
   margin: 0;
 }
+
+/* Daftar butir di dalam teks konten ("- ..." di JSON) */
+.teks-list {
+  padding-left: var(--s3);
+  list-style: disc;
+}
+
+.teks-list li + li {
+  margin-top: 4px;
+}
+
+.konfirmasi-aksi .btn {
+  padding: 0 var(--s1);
+}

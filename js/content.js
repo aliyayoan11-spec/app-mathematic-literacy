@@ -14,9 +14,11 @@ export async function muatJSON(path) {
   return cache.get(path);
 }
 
+// Setiap modul butuh `id` unik sebagai kunci progres. Jika tidak ditulis di
+// daftar-modul.json, id diturunkan dari nomor: nomor 0 → "modul-0".
 export async function muatDaftarModul() {
   const data = await muatJSON('data/daftar-modul.json');
-  return data.modul;
+  return data.modul.map((m) => ({ id: `modul-${m.nomor}`, ...m }));
 }
 
 // Muat 4 soal pretest/posttest (instrumen penelitian, tanpa kunci jawaban).

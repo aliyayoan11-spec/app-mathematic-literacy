@@ -127,7 +127,8 @@ export async function render(container, { nomor, k }) {
   });
 
   const langkah = modul.langkah[k - 1];
-  const penyaji = (PENYAJI[langkah.tipe] ?? belumDidukung)(langkah, { mundur });
+  // Langkah tanpa "tipe" dianggap penjelasan biasa.
+  const penyaji = (PENYAJI[langkah.tipe ?? 'penjelasan'] ?? belumDidukung)(langkah, { mundur });
   const persen = Math.round((k / total) * 100);
 
   container.innerHTML = `
