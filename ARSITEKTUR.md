@@ -67,10 +67,11 @@ Frontend tetap **HTML + CSS + JavaScript biasa** (bukan React, tanpa build). npm
 └── CLAUDE.md
 ```
 
-Rencana frontend chatbot (dibuat setelah layar latihan, lihat `TASKS.md` Tahap C):
+Frontend chatbot (sudah dibuat):
 ```
-js/chat-api.js              # kirim percakapan ke /api/chat
-js/components/chat-panel.js # panel "Tanya pembimbing" di layar latihan
+js/chat-api.js              # kirim percakapan ke /api/chat (bukan ke DeepSeek)
+js/components/chat-panel.js # panel "Tanya Pembimbing" di layar latihan
+js/screens/practice.js      # langkah bertipe "latihan" (versi dasar, tempat panel chat)
 ```
 
 ## 3. Model data konten
@@ -324,5 +325,7 @@ Hanya: prompt sistem, teks soal/pertanyaan latihan yang sedang dikerjakan, dan i
 
 ### 8.5 Batasan
 - Chatbot **tidak tersedia di mode tes** (pretest/posttest).
-- Chatbot hanya muncul di layar latihan (keputusan letak final menyusul).
+- Chatbot hanya muncul di langkah bertipe `latihan` di modul: tombol **Tanya Pembimbing** di bawah kotak soal (kotak soal sticky, tetap terlihat). Tidak ada di penjelasan, contoh, ringkasan, pretest, maupun posttest.
+- Frontend hanya mengirim isi percakapan + `konteks.soal` + `konteks.pertanyaan` (tahap yang sedang dikerjakan). Kunci jawaban, hint, dan `salahUmum` tidak pernah dikirim.
+- Jika backend menjawab galat, frontend menampilkan `galat` apa adanya (sudah ramah). Jika server tidak bisa dihubungi, frontend menampilkan pesan ramah sendiri. Pesan siswa yang gagal dikembalikan ke kolom ketik.
 - Serverless tidak menyimpan state, jadi belum ada batas jumlah pesan per siswa di sisi server; biaya dipantau dari dashboard DeepSeek.

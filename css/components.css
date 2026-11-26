@@ -605,3 +605,120 @@ mark.sorot {
 .konfirmasi-aksi .btn {
   padding: 0 var(--s1);
 }
+
+/* ---------- Layar latihan ---------- */
+.kotak-soal {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  max-height: 45vh;
+  overflow-y: auto;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.kotak-soal summary {
+  min-height: 44px;
+  padding: var(--s1) var(--s2);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.kotak-soal-isi {
+  padding: 0 var(--s2) var(--s2);
+}
+
+.kotak-soal-isi .visual {
+  background: var(--bg);
+}
+
+.latihan-pertanyaan {
+  font-weight: 600;
+}
+
+/* ---------- Panel Tanya Pembimbing ---------- */
+.chat-panel {
+  margin-top: var(--s1);
+  padding: var(--s2);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.chat-panel > * + * {
+  margin-top: var(--s2);
+}
+
+.chat-info {
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+
+.chat-log {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+}
+
+.chat-log:empty {
+  display: none;
+}
+
+.chat-msg {
+  padding: var(--s1) var(--s2);
+  border-radius: var(--radius);
+}
+
+.chat-siswa {
+  align-self: flex-end;
+  max-width: 85%;
+  border: 1px solid var(--border);
+}
+
+.chat-pembimbing {
+  max-width: 92%;
+  background: var(--surface);
+}
+
+.chat-nama {
+  display: block;
+  color: var(--muted);
+  font-size: var(--fs-small);
+  font-weight: 600;
+}
+
+.chat-menunggu {
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+
+.chat-galat {
+  padding: var(--s1) var(--s2);
+  border-left: 4px solid var(--err);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-size: var(--fs-small);
+}
+
+.chat-form {
+  display: flex;
+  gap: var(--s1);
+  align-items: flex-end;
+}
+
+.chat-form textarea {
+  flex: 1;
+  min-width: 0;
+  min-height: var(--tap);
+  padding: var(--s1);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  font: inherit;
+  font-size: var(--fs-body);
+  resize: vertical;
+}
+
+.chat-form textarea:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+}

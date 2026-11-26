@@ -72,6 +72,48 @@
       ]
     },
     {
+      "tipe": "latihan",
+      "id": "m2-l1",
+      "judul": "Paling sedikit satu Angka",
+      "soal": "Dua koin dilempar bersamaan. Berapa peluang muncul paling sedikit satu Angka?",
+      "visual": { "jenis": "koin", "jumlah": 2 },
+      "tahap": [
+        {
+          "pertanyaan": "Berapa banyak anggota ruang sampel? n(S) =",
+          "jawaban": "4",
+          "hint": [
+            "Tulis dulu semua hasil yang mungkin.",
+            "Koin pertama A atau G, koin kedua A atau G.",
+            "Contoh: untuk 1 koin dan 1 dadu, hasilnya 2 × 6 = 12."
+          ],
+          "salahUmum": {
+            "3": "Apakah AG dan GA sama? Ingat, koin pertama dan koin kedua berbeda.",
+            "2": "Itu ruang sampel satu koin. Di sini ada dua koin."
+          }
+        },
+        {
+          "pertanyaan": "Berapa banyak hasil yang memuat paling sedikit satu A?",
+          "jawaban": "3",
+          "hint": [
+            "Cek satu per satu: AA, AG, GA, GG.",
+            "Mana yang ada huruf A-nya?",
+            "Contoh lain: pada satu dadu, hasil yang genap adalah 2, 4, dan 6. Jadi ada 3 hasil."
+          ]
+        },
+        {
+          "pertanyaan": "Peluangnya P =",
+          "jawaban": "3/4",
+          "terimaJuga": ["0,75", "0.75", "6/8"],
+          "hint": [
+            "Peluang = n(A) : n(S).",
+            "Ambil n(A) dari tahap 2 dan n(S) dari tahap 1.",
+            "Contoh lain: jika n(A) = 2 dan n(S) = 5, peluangnya 2/5."
+          ]
+        }
+      ],
+      "cekUlang": "Apakah peluangmu berada di antara 0 dan 1?"
+    },
+    {
       "tipe": "ringkasan",
       "poin": [
         "Dua koin: S = {AA, AG, GA, GG}, n(S) = 4.",

@@ -24,7 +24,7 @@ Centang `[x]` setiap tugas yang selesai. Kerjakan berurutan. Satu tahap selesai 
 - [x] Sorotan untuk angka yang baru muncul
 
 ## Tahap 3 — Latihan interaktif
-- [ ] Layar Latihan: kotak soal sticky + kolom jawaban per tahap
+- [ ] Layar Latihan: kotak soal sticky + kolom jawaban per tahap — versi dasar sudah ada (`js/screens/practice.js`: kotak soal sticky, pertanyaan tahap satu per satu, panel Tanya Pembimbing); **kolom jawaban + tombol Cek belum**
 - [ ] Pemeriksa jawaban (normalisasi, kesetaraan pecahan, `terimaJuga`)
 - [ ] Umpan balik `salahUmum`
 - [ ] Panel hint 3 level + pencatatan hint dipakai
@@ -45,7 +45,7 @@ Backend boleh dikerjakan lebih dulu; tampilan chat setelah layar latihan (Tahap 
 - [x] Integrasi DeepSeek tersambung (uji lokal 18 Nov 2026): key diterima DeepSeek; galat 402 "saldo tidak cukup" ditangani dengan pesan ramah untuk siswa; potongan key di pesan galat DeepSeek disamarkan di log
 - [ ] **Menunggu saldo DeepSeek diisi:** uji percakapan langsung, 8 skenario (siswa mendesak minta jawaban, menebak, mengaku guru, ruang sampel dua koin AG = GA, langsung hitung peluang tanpa ruang sampel, dua dadu 6 + 6, frekuensi relatif 28/22, peluang bola dibagi banyak warna). Perilaku chatbot dengan DeepSeek sungguhan **belum pernah diuji**
 - [ ] Hubungkan repo ke Vercel + isi Environment Variables `DEEPSEEK_API_KEY`
-- [ ] Frontend: `js/chat-api.js` + panel "Tanya pembimbing" di layar latihan (tidak ada di mode tes)
+- [x] Frontend: `js/chat-api.js` + panel "Tanya Pembimbing" (`js/components/chat-panel.js`) di layar latihan; tidak ada di pretest/posttest; saldo habis dan internet putus → pesan ramah (diuji dengan server lokal + DeepSeek sungguhan yang menjawab 402)
 - [ ] Uji perilaku: chatbot tidak membocorkan jawaban akhir walau didesak; pesan singkat, satu pertanyaan
 - [ ] Perbarui `PRD.md` (chat saat ini tertulis "di luar cakupan") setelah disetujui dosen
 
@@ -61,7 +61,7 @@ Backend boleh dikerjakan lebih dulu; tampilan chat setelah layar latihan (Tahap 
 
 ## Tahap 6 — Tes & pengiriman data
 - [x] Layar Tes (mode pre & post), tanpa hint/umpan balik/chatbot; jawaban tersimpan otomatis; konfirmasi "Kirim jawaban?"; tes terkunci setelah dikirim
-- [ ] Aturan akses: pretest dulu; posttest setelah semua modul selesai — kode ada di riwayat git, tetapi `js/akses.js` saat ini memakai **Mode Bebas Testing** (semua terbuka). Kembalikan sebelum dipakai siswa
+- [x] Aturan akses: pretest dulu; modul berurutan; posttest setelah semua modul selesai (Mode Bebas Testing sudah dihapus)
 - [ ] Buat Google Sheet (tab `Pretest`, `Posttest`) + Apps Script `doPost`, deploy Web App, isi `APPS_SCRIPT_URL` di `js/config.js`
 - [x] `api.js`: kirim, tangani gagal, kirim ulang, salin jawaban (pengiriman sungguhan belum diuji karena URL Apps Script belum ada)
 - [x] Halaman peneliti tersembunyi `#/peneliti`: status perangkat, salin jawaban, reset progres (konfirmasi ketik RESET)

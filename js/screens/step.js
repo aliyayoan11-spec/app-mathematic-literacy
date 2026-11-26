@@ -5,6 +5,7 @@ import { muatDaftarModul, muatModul } from '../content.js';
 import { teksHTML, teksBarisHTML } from '../components/teks.js';
 import { visualHTML } from '../components/visuals.js';
 import { esc } from '../dom.js';
+import { latihan } from './practice.js';
 
 // Posisi layar sebelumnya, untuk tahu apakah siswa datang dengan tombol Kembali.
 let posisiSebelumnya = null;
@@ -85,7 +86,7 @@ function belumDidukung(l) {
   };
 }
 
-const PENYAJI = { penjelasan, contoh, ringkasan };
+const PENYAJI = { penjelasan, contoh, ringkasan, latihan };
 
 // ---------- Layar ----------
 
