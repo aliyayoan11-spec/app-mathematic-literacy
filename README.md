@@ -24,8 +24,11 @@ Aplikasi web (mobile-first, bisa dibuka di smartphone dan browser laptop) untuk 
 Tahap **Development** (ADDIE).
 
 - Kerangka aplikasi (Tahap 0–1) dan mesin materi (Tahap 2) sudah dibuat: layar Masuk, Peta Modul, dan layar langkah materi.
-- Backend chatbot pembimbing `/api/chat` (Tahap C) sudah dibuat dengan tahapan RMT versi dosen. Integrasi DeepSeek sudah tersambung: key diterima, dan galat saldo habis (402) ditampilkan ke siswa sebagai pesan ramah.
-- **Uji percakapan langsung dengan DeepSeek menunggu saldo diisi.** Sampai saat itu, perilaku chatbot baru diuji dengan DeepSeek tiruan.
-- Tampilan chat di aplikasi belum dibuat (menunggu layar latihan, Tahap 3).
+- **Pretest dan posttest** sudah ada: 4 soal uraian dari Tabel 2, jawaban tersimpan otomatis, tanpa hint, umpan balik, atau chatbot.
+- **Aturan akses asli aktif**: pretest wajib dulu, modul terbuka berurutan, posttest setelah semua modul selesai.
+- **Layar latihan lengkap** (Tahap 3): kolom jawaban per tahap, tombol Cek dengan umpan balik, hint 3 level (jawaban akhir tidak pernah dibuka), pembahasan setelah 3× salah, dan cek ulang.
+- **8 latihan** tersebar di Modul 0–5, disusun dari kesulitan hasil uji coba soal.
+- **Panel Tanya Pembimbing** (chatbot RMT) tampil di semua latihan. Backend `/api/chat` memakai tahapan RMT versi dosen; integrasi DeepSeek sudah tersambung (key diterima, galat saldo habis ditampilkan sebagai pesan ramah).
+- **Uji percakapan langsung dengan DeepSeek menunggu saldo diisi.** Sampai saat itu, balasan chatbot baru diuji dengan DeepSeek tiruan.
 
 Detail per tugas ada di `TASKS.md`.
