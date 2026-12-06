@@ -1,10 +1,91 @@
 {
+  "id": "modul-5",
   "nomor": 5,
   "judul": "Frekuensi Harapan",
+  "tujuan": "Menghitung frekuensi harapan Fh = P(A) × n dan menafsirkan hasilnya.",
   "langkah": [
     {
-      "judul": "Menghitung Frekuensi Harapan",
-      "teks": "**Frekuensi harapan** (Fh) adalah banyaknya kemunculan suatu kejadian yang diharapkan dari sejumlah total percobaan yang dilakukan.\n\nRumus:\nFh = P(A) × Jumlah Percobaan"
+      "tipe": "penjelasan",
+      "judul": "Berapa kali diharapkan?",
+      "visual": {
+        "jenis": "dadu",
+        "mata": [
+          6
+        ],
+        "label": false
+      },
+      "teks": "Peluang muncul mata 6 adalah {1/6}: kira-kira 1 kali dari setiap 6 lemparan. Jika dadu dilempar 30 kali, berapa kali mata 6 diharapkan muncul?"
+    },
+    {
+      "tipe": "contoh",
+      "judul": "1 dari 6 → … dari 30",
+      "visual": {
+        "jenis": "dadu",
+        "mata": [
+          6
+        ],
+        "label": false
+      },
+      "tahap": [
+        {
+          "teks": "{1/6} berarti 1 kali dari setiap 6 lemparan."
+        },
+        {
+          "teks": "30 lemparan = 6 + 6 + 6 + 6 + 6. Ada ==5== kelompok berisi 6 lemparan."
+        },
+        {
+          "teks": "Setiap kelompok diharapkan 1 kali mata 6. Jadi mata 6 diharapkan muncul ==5== kali."
+        }
+      ]
+    },
+    {
+      "tipe": "penjelasan",
+      "judul": "Rumus frekuensi harapan",
+      "teks": [
+        "**Frekuensi harapan** (Fh) adalah banyaknya kemunculan suatu kejadian yang diharapkan dari sejumlah percobaan.",
+        "Fh = P(A) × banyak percobaan. Contoh tadi: Fh = {1/6} × 30 = ==5==."
+      ]
+    },
+    {
+      "tipe": "penjelasan",
+      "judul": "Harapan, bukan kepastian",
+      "visual": {
+        "jenis": "dadu",
+        "mata": [
+          6
+        ],
+        "label": false
+      },
+      "teks": "Fh adalah perkiraan. Dari 30 lemparan, mata 6 bisa saja muncul 4 atau 7 kali. Fh tidak pernah lebih dari banyak percobaan, karena P(A) paling besar 1."
+    },
+    {
+      "tipe": "contoh",
+      "judul": "Frekuensi harapan bola merah",
+      "visual": {
+        "jenis": "bola",
+        "isi": [
+          {
+            "warna": "merah",
+            "jumlah": 1
+          },
+          {
+            "warna": "putih",
+            "jumlah": 4
+          }
+        ]
+      },
+      "teks": "Satu bola diambil lalu dikembalikan, diulang 50 kali.",
+      "tahap": [
+        {
+          "teks": "n(S) = 1 + 4 = ==5== bola. Bola merah ada ==1==."
+        },
+        {
+          "teks": "P(merah) = =={1/5}==."
+        },
+        {
+          "teks": "Fh = {1/5} × 50 = 50 : 5 = ==10== kali."
+        }
+      ]
     },
     {
       "tipe": "latihan",
@@ -77,6 +158,14 @@
         "benar": "Ya",
         "penjelasan": "Peluang tidak pernah lebih dari 1, jadi frekuensi harapan tidak mungkin lebih dari banyak percobaan."
       }
+    },
+    {
+      "tipe": "ringkasan",
+      "poin": [
+        "Fh = P(A) × banyak percobaan.",
+        "Fh adalah perkiraan, bukan kepastian.",
+        "Fh tidak pernah lebih dari banyak percobaan."
+      ]
     }
   ]
 }

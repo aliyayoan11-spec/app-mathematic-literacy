@@ -1,10 +1,106 @@
 {
+  "id": "modul-3",
   "nomor": 3,
   "judul": "Peluang Teoretis",
+  "tujuan": "Menghitung peluang teoretis P(A) = n(A)/n(S) dan memahami 0 ≤ P(A) ≤ 1.",
   "langkah": [
     {
-      "judul": "Konsep Peluang Teoretis",
-      "teks": "**Peluang teoretis** adalah perbandingan antara jumlah kejadian yang diharapkan (titik sampel) dengan seluruh kejadian yang mungkin pada suatu ruang sampel dengan asumsi setiap kejadian memiliki kesempatan yang sama.\n\nRumus Peluang Suatu Kejadian A:\nP(A) = {n(A)/n(S)}\n\nKeterangan:\n- n(A) = Banyaknya anggota kejadian A\n- n(S) = Banyaknya seluruh titik sampel dalam ruang sampel"
+      "tipe": "penjelasan",
+      "judul": "Seberapa mungkin?",
+      "visual": {
+        "jenis": "dadu",
+        "mata": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "label": false
+      },
+      "teks": "**Peluang** mengukur seberapa mungkin suatu kejadian terjadi. Misalnya, seberapa mungkin sebuah dadu menunjukkan mata 3 sekali lempar?"
+    },
+    {
+      "tipe": "contoh",
+      "judul": "Peluang muncul mata 3",
+      "visual": {
+        "jenis": "dadu",
+        "mata": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "label": false
+      },
+      "tahap": [
+        {
+          "teks": "Ruang sampel dadu: S = {1, 2, 3, 4, 5, 6}, jadi n(S) = ==6==."
+        },
+        {
+          "visual": {
+            "jenis": "dadu",
+            "mata": [
+              3
+            ],
+            "label": false
+          },
+          "teks": "Kejadian A: muncul mata 3. Hanya ada satu, jadi n(A) = ==1==."
+        },
+        {
+          "teks": "Peluangnya 1 dari 6, ditulis P(A) = =={1/6}==."
+        }
+      ]
+    },
+    {
+      "tipe": "penjelasan",
+      "judul": "Rumus peluang teoretis",
+      "teks": [
+        "Dari contoh tadi: P(A) = {n(A)/n(S)}.",
+        "n(A) = banyak hasil yang diharapkan. n(S) = banyak semua hasil yang mungkin. Rumus ini berlaku jika setiap hasil punya kesempatan yang sama."
+      ]
+    },
+    {
+      "tipe": "penjelasan",
+      "judul": "Nilai peluang: 0 sampai 1",
+      "visual": {
+        "jenis": "dadu",
+        "mata": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "label": false
+      },
+      "teks": "Muncul mata 8 pada dadu itu **mustahil**: P = {0/6} = ==0==. Muncul mata kurang dari 8 itu **pasti**: P = {6/6} = ==1==. Jadi selalu 0 ≤ P(A) ≤ 1."
+    },
+    {
+      "tipe": "contoh",
+      "judul": "Dua dadu: mata kembar",
+      "visual": {
+        "jenis": "dadu",
+        "mata": [
+          3,
+          3
+        ]
+      },
+      "tahap": [
+        {
+          "teks": "Susun ruang sampel dulu. Dua dadu: n(S) = 6 × 6 = ==36==."
+        },
+        {
+          "teks": "Kejadian A: mata kembar, yaitu (1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6). Jadi n(A) = ==6==."
+        },
+        {
+          "teks": "P(A) = {6/36} → dibagi 6 → =={1/6}==."
+        }
+      ]
     },
     {
       "tipe": "latihan",
@@ -142,6 +238,15 @@
         "benar": "Ya",
         "penjelasan": "{4/10} + {5/10} + {1/10} = {10/10} = 1. Jumlah peluang semua hasil selalu 1."
       }
+    },
+    {
+      "tipe": "ringkasan",
+      "poin": [
+        "P(A) = {n(A)/n(S)}.",
+        "Susun ruang sampel dulu, baru hitung peluang.",
+        "Selalu 0 ≤ P(A) ≤ 1. Mustahil = 0, pasti = 1.",
+        "Untuk benda seperti bola, n(S) adalah banyak semua benda, bukan banyak warna."
+      ]
     }
   ]
 }

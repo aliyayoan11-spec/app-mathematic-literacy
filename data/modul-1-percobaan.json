@@ -1,14 +1,119 @@
 {
+  "id": "modul-1",
   "nomor": 1,
   "judul": "Percobaan & Ruang Sampel",
+  "tujuan": "Menjelaskan percobaan, titik sampel, ruang sampel, dan kejadian; menentukan ruang sampel satu benda.",
   "langkah": [
     {
-      "judul": "Apa itu Percobaan dalam Peluang?",
-      "teks": "Dalam matematika, **percobaan** adalah suatu kegiatan atau proses yang dapat menghasilkan beberapa kemungkinan hasil (kejadian).\n\nContohnya:\n- Melempar uang logam\n- Melempar dadu\n- Mengambil kartu secara acak\n\nSetiap hasil yang mungkin terjadi dari sebuah percobaan disebut sebagai **titik sampel**, sedangkan seluruh kumpulan titik sampel yang mungkin dari suatu percobaan disebut **ruang sampel (S)**."
+      "tipe": "penjelasan",
+      "judul": "Apa itu percobaan?",
+      "visual": {
+        "jenis": "koin",
+        "jumlah": 1
+      },
+      "teks": "Melempar koin adalah sebuah **percobaan**: kegiatan yang hasilnya belum pasti sebelum dilakukan. Melempar dadu dan mengambil kartu atau bola secara acak juga percobaan."
     },
     {
-      "judul": "Contoh Ruang Sampel Dadu",
-      "teks": "Jika kita melempar sebuah dadu bermata enam, maka kemungkinan hasil yang muncul adalah angka 1, 2, 3, 4, 5, atau 6.\n\n- **Ruang Sampel (S)** = {1, 2, 3, 4, 5, 6}\n- **Banyaknya titik sampel n(S)** = 6"
+      "tipe": "penjelasan",
+      "judul": "Titik sampel",
+      "visual": {
+        "jenis": "koin",
+        "sisi": [
+          "A",
+          "G"
+        ],
+        "label": [
+          "Angka",
+          "Gambar"
+        ]
+      },
+      "teks": "Koin bisa muncul A (Angka) atau G (Gambar). Setiap hasil yang mungkin disebut **titik sampel**. Jadi satu koin punya 2 titik sampel: A dan G."
+    },
+    {
+      "tipe": "penjelasan",
+      "judul": "Ruang sampel",
+      "visual": {
+        "jenis": "koin",
+        "sisi": [
+          "A",
+          "G"
+        ],
+        "label": [
+          "Angka",
+          "Gambar"
+        ]
+      },
+      "teks": "Kumpulan semua titik sampel disebut **ruang sampel**, ditulis S. Untuk satu koin: S = {A, G}. Banyak anggotanya ditulis n(S), jadi n(S) = ==2==."
+    },
+    {
+      "tipe": "contoh",
+      "judul": "Ruang sampel satu dadu",
+      "visual": {
+        "jenis": "dadu",
+        "mata": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "label": false
+      },
+      "tahap": [
+        {
+          "teks": "Dadu punya 6 sisi. Setiap sisi punya mata yang berbeda."
+        },
+        {
+          "teks": "Hasil yang mungkin: 1, 2, 3, 4, 5, 6. Jadi S = {1, 2, 3, 4, 5, 6}."
+        },
+        {
+          "teks": "Ada 6 titik sampel, jadi n(S) = ==6==."
+        }
+      ]
+    },
+    {
+      "tipe": "penjelasan",
+      "judul": "Kejadian",
+      "visual": {
+        "jenis": "dadu",
+        "mata": [
+          2,
+          4,
+          6
+        ],
+        "label": false,
+        "keterangan": "mata genap"
+      },
+      "teks": "**Kejadian** adalah bagian dari ruang sampel. Misalnya kejadian A: muncul mata genap. A = {2, 4, 6}, jadi n(A) = ==3==."
+    },
+    {
+      "tipe": "contoh",
+      "judul": "Mengambil satu bola",
+      "visual": {
+        "jenis": "bola",
+        "isi": [
+          {
+            "warna": "merah",
+            "jumlah": 2
+          },
+          {
+            "warna": "biru",
+            "jumlah": 3
+          }
+        ]
+      },
+      "tahap": [
+        {
+          "teks": "Kotak berisi 2 bola merah dan 3 bola biru. Satu bola diambil secara acak."
+        },
+        {
+          "teks": "Setiap **bola** adalah satu titik sampel, bukan setiap warna."
+        },
+        {
+          "teks": "Jadi n(S) = 2 + 3 = ==5==, bukan 2."
+        }
+      ]
     },
     {
       "tipe": "latihan",
@@ -64,6 +169,16 @@
         "benar": "Ya",
         "penjelasan": "Kejadian adalah bagian dari ruang sampel, jadi n(A) tidak pernah lebih dari n(S)."
       }
+    },
+    {
+      "tipe": "ringkasan",
+      "poin": [
+        "Percobaan: kegiatan yang hasilnya belum pasti.",
+        "Titik sampel: satu hasil yang mungkin.",
+        "Ruang sampel S: kumpulan semua titik sampel. Banyaknya ditulis n(S).",
+        "Kejadian: bagian dari ruang sampel.",
+        "Benda yang warnanya sama tetap dihitung satu per satu."
+      ]
     }
   ]
 }
