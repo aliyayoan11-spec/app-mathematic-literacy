@@ -57,8 +57,8 @@ Backend boleh dikerjakan lebih dulu; tampilan chat setelah layar latihan (Tahap 
 - [ ] Simulator lempar koin/dadu (1× dan 10×) + tabel turus + grafik batang sederhana
 
 ## Tahap 5 — Konten
-- [ ] Tulis `modul-0` s.d. `modul-5` (JSON) sesuai `KONTEN.md`
-- [ ] Hitung ulang semua kunci jawaban
+- [ ] Tulis `modul-0` s.d. `modul-5` (JSON) sesuai `KONTEN.md` — **sebagian**: semua modul sudah punya penjelasan + contoh bergambar (≤ 40 kata per layar), latihan, dan ringkasan. **Belum**: contoh berlubang (tipe `contoh-berlubang`) dan soal literasi kontekstual di akhir modul (KONTEN.md bagian 7)
+- [x] Hitung ulang semua kunci jawaban (8 latihan + angka contoh, diperiksa otomatis)
 - [x] Tulis `tes.json` (4 soal Tabel 2, persis sama; tanpa kunci jawaban)
 
 ## Tahap 6 — Tes & pengiriman data
